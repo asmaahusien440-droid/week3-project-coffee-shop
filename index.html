@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <title>Coffee</title>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-mug-hot"></i>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#">Products</a></li>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Testimonial</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero">
+
+            <div class="info">
+                <h1>Enjoy Your Favorite</h1>
+                <h1>Coffee with Ngopi</h1>
+                <p>
+                    Discover tranquility at Ngopi for unwinding,
+                    where your evenings are perfected with relaxation
+                    and rich flavors.
+                </p>
+            </div>
+
+            <button class="explore-button">
+                EXPLORE PRODUCT
+            </button>
+
+            <div class="photos-cards">
+                <div class="hero-image image-1">
+                    <img src="Hero1.jpeg" alt="Coffee">
+                </div>
+                <div class="hero-image image-2">
+                    <img src="Hero2.jpeg" alt="Coffee">
+                </div>
+                <div class="hero-image image-3">
+                    <img src="Hero3.jpeg" alt="Coffee">
+                </div>
+                <div class="hero-image image-4">
+                    <img src="Hero4.jpeg" alt="Coffee">
+                </div>
+                <div class="hero-image image-5">
+                    <img src="Hero5.jpg" alt="Coffee">
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- STATE SECTION -->
+        <section class="stats">
+
+            <div class="stat-item">
+                <h2>30+</h2>
+                <p>Coffee Variant</p>
+           </div>
+
+           <div class="stat-item">
+                <h2>20+</h2>
+                <p>Meeting Room</p>
+           </div>
+
+           <div class="stat-item">
+                <h2>25+</h2>
+                <p>Event Space</p>
+           </div>
+
+           <div class="stat-item">
+                <h2>40+</h2>
+                <p>Global Achievement</p>
+           </div>
+
+        </section>
+
+
+       
+        <!-- PRODUCTS SECTION-->
+        <section class="products-section" id="products">
+            <div class="section-title">
+                <p>Our Products</p>
+                <h2>From Top Quality Materials</h2>
+            </div>
+
+            <div class="product-categories">
+                <button class="category active">Latte</button>
+                <button class="category">Robusta</button>
+                <button class="category">Arabica</button>
+            </div>
+
+            <div class="products-container" id="productsContainer"></div>
+            <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+
+            <!-- SELECTED COFFEE -->
+            <div class="selected-coffee" id="selectedCoffeeBox">
+
+                <h3>Selected Coffee</h3>
+                <p id="coffeeName">Choose a coffee</p>
+                <p id="coffeePrice">Price: -</p>
+                <p id="coffeeCategory">Category: -</p>
+
+                <div class="size-options">
+                    <p>Choose Size:</p>
+                    <button onclick="chooseSize('Small')">Small</button>
+                    <button onclick="chooseSize('Medium')">Medium</button>
+                    <button onclick="chooseSize('Large')">Large</button>
+
+                </div>
+
+                <p id="sizePrice">Size Extra: -</p>
+                <p id="priceCategory">Price Category: -</p>
+                <p id="quantityResult">Quantity: -</p>
+                <button class="quantity-button" onclick="chooseQuantity()">
+                    Choose Quantity
+                </button>
+
+                <div class="order-summary" id="orderSummary">
+                    <h3>Order Summary</h3>
+                    <p id="summaryCustomer">Customer: -</p>
+                    <p id="summaryCoffee">Coffee: -</p>
+                    <p id="summarySize">Size: -</p>
+                    <p id="summaryQuantity">Quantity: -</p>
+                    <p id="summaryPrice">Price per cup: -</p>
+                    <p id="summaryTotal">Total: -</p>
+                    <button class="order-button" onclick="showOrderSummary()">
+                        Confirm Order
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ABOUT US SECTION -->
+        <section class="about-section" id="about">
+            <div class="about-title">
+                <p>About us</p>
+                <h2>Why we are the best</h2>
+            </div>
+  
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel
+                      sit dolor fringilla volutpat lectus amet. Integer sed pretium odio
+                      lectus at malesuada sed eget nunc. Viverra malesuada viverra
+                      id vel tortor dui adipiscing.
+                    </p>
+                    <p> Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel
+                        sit dolor fringilla volutpat lectus amet. Integer sed pretium odio
+                        lectus at malesuada sed eget nunc.
+                    </p>
+                    <p> Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel
+                        sit dolor fringilla volutpat lectus amet.
+                    </p>
+
+                   <button class="read-more">
+                        READ MORE
+                        <span>↘</span>
+                   </button>
+
+                </div>
+
+                <div class="about-images">
+                    <div class="about-image image-left">
+                        <img src="Hero2.jpeg" alt="Coffee preparation">
+                    </div>
+                    <div class="about-image image-right">
+                        <img src="Hero1.jpeg" alt="Coffee beans">
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TESTIMONIALS SECTION -->
+        <section class="testimonials-section">
+            <div class="section-title">
+                <p>Testimonial</p>
+                <h2>What our buyers say</h2>
+            </div>
+            
+            <div class="testimonials-container">
+                
+                <div class="testimonial-card">
+                    <div class="customer-profile">
+                        <img src="person1.jpeg" alt="Michael Wong">
+                        <div class="customer-info">
+                            <h4>Michael Wong</h4>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel sit dolor fringilla volutpat lectus amet. Integer sed pretium odio lectus at malesuada sed eget nunc.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="customer-profile">
+                        <img src="person2.jpeg" alt="Avril Song">
+                        <div class="customer-info">
+                            <h4>Avril Song</h4>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel sit dolor fringilla volutpat lectus amet. Integer sed pretium odio lectus at malesuada sed eget nunc.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="customer-profile">
+                        <img src="person3.jpeg" alt="Jeanne Wood">
+                        <div class="customer-info">
+                            <h4>Jeanne Wood</h4>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                    <p class="testimonial-text">Lorem ipsum dolor sit amet consectetur. Scelerisque urna vel sit dolor fringilla volutpat lectus amet. Integer sed pretium odio lectus at malesuada sed eget nunc.</p>
+                </div>
+
+            </div>
+
+            <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </section>
+
+        
+        <!-- ================= FOOTER SECTION ================= -->
+        <footer class="footer-section">
+            <div class="footer-container">
+                <div class="footer-col brand-info">
+                    <h3 class="footer-logo"><i class="fa-solid fa-mug-hot"></i> Ngopi</h3>
+                    <p>Discover tranquility at Ngopi a sanctuary for unwinding, where your evenings are perfected with relaxation and rich flavors.</p>
+                    <div class="contact-details">
+                        <p>hello@ngopi.com</p>
+                        <p>Phone : +01 23456789</p>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">Services</a></li>
+                        <li><a href="#">Portfolio</a></li>
+                        <li><a href="#">About us</a></li>
+                        <li><a href="#">Testimonial</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Support</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Social Media</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                    
+                    <h4 class="subscribe-title">Subscribe</h4>
+                    <form class="subscribe-form">
+                        <i class="fa-regular fa-envelope input-icon"></i>
+                        <input type="email" placeholder="name@domain.com" required>
+                        <button type="submit">Send</button>
+                    </form>
+                </div>
+                
+            </div>
+        </footer>
+
+    </main>
+    <script src="script.js"></script>
+
+</body>
+</html>
